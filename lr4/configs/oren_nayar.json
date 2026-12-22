@@ -1,0 +1,30 @@
+{
+  "input": {
+    "file_name": "../data/control_ellipsoid.dat"
+  },
+  "output": {
+    "file_name": "../../results/ellipsoid.stl",
+    "format": "stl",
+    "bmp_file": "../../results/oren_nayar.bmp"
+  },
+  "reflection_model": {
+    "name": "oren_nayar",
+    "base_color": [0.23, 0.42, 0.31],
+    "ambient": 0.09,
+    "diffuse": 0.76,
+    "specular": 0.51,
+    "shininess": 34,
+    "roughness_deg": 42
+  },
+  "light": {
+    "direction": [-0.65, 0.55, 1.08],
+    "color": [1, 1, 1],
+    "intensity": 1.1
+  },
+  "camera": {
+    "direction": [0.39, -0.72, 1.35],
+    "up": [0, 1, 0],
+    "width": 721,
+    "height": 520
+  }
+}
